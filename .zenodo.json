@@ -1,0 +1,11 @@
+{
+  "title": "Code, pre-specified analysis plan and results for \"Does Rebalancing Still Help When Duplicates Are Removed? A Controlled Study of Class Imbalance on UNSW-NB15\"",
+  "upload_type": "software",
+  "description": "Notebooks (v3 used for the reported run; v3.1 with per-fold XGBoost class weights), the dated pre-specified analysis plan with an English translation, analysis and figure scripts, per-run results, tuned hyperparameters and data audit for a controlled factorial study of class rebalancing (class weighting, full and partial random undersampling, SMOTENC) with Decision Tree, Random Forest and XGBoost on UNSW-NB15 under duplicate and train-test overlap control. The release archive results_v3_full.zip contains per-run predictions and probabilities. UNSW-NB15 itself is not redistributed.",
+  "creators": [
+    {"name": "Dang, Xuan Huy", "affiliation": "University of Economics Ho Chi Minh City (UEH)", "orcid": "0009-0005-5377-7061"},
+    {"name": "Nguyen, Quoc Hung", "affiliation": "University of Economics Ho Chi Minh City (UEH)", "orcid": "0000-0002-6363-0160"}
+  ],
+  "keywords": ["network intrusion detection", "UNSW-NB15", "class imbalance", "duplicate records", "data leakage", "SMOTENC", "XGBoost", "reproducibility"],
+  "access_right": "open"
+}
