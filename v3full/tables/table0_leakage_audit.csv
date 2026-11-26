@@ -1,0 +1,9 @@
+Measure,Count,% of the corresponding set
+Training rows,175341,100.0
+Exact duplicate training rows (features + label),67601,38.55401759999088
+Feature groups with conflicting 10-class labels (train),1772,
+Feature groups with conflicting binary labels (train),229,
+Test rows,82332,100.0
+Test rows whose features also appear in training,8541,10.373852208132925
+Duplicate rows within the test set,26387,32.04950687460526
+Rows remaining in test_clean,53915,65.48486615167857

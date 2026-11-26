@@ -1,0 +1,60 @@
+{"version": "original", "task": "binary", "strategy": "none", "seed": 0, "before": [56000, 119341], "after": [56000, 119341]}
+{"version": "original", "task": "binary", "strategy": "class_weight", "seed": 0, "before": [56000, 119341], "after": [56000, 119341]}
+{"version": "original", "task": "binary", "strategy": "rus", "seed": 0, "before": [56000, 119341], "after": [56000, 56000]}
+{"version": "original", "task": "binary", "strategy": "rus_partial", "seed": 0, "before": [56000, 119341], "after": [56000, 87670]}
+{"version": "original", "task": "binary", "strategy": "smotenc", "seed": 0, "before": [56000, 119341], "after": [119341, 119341]}
+{"version": "original", "task": "binary", "strategy": "none", "seed": 1, "before": [56000, 119341], "after": [56000, 119341]}
+{"version": "original", "task": "binary", "strategy": "class_weight", "seed": 1, "before": [56000, 119341], "after": [56000, 119341]}
+{"version": "original", "task": "binary", "strategy": "rus", "seed": 1, "before": [56000, 119341], "after": [56000, 56000]}
+{"version": "original", "task": "binary", "strategy": "rus_partial", "seed": 1, "before": [56000, 119341], "after": [56000, 87670]}
+{"version": "original", "task": "binary", "strategy": "smotenc", "seed": 1, "before": [56000, 119341], "after": [119341, 119341]}
+{"version": "original", "task": "binary", "strategy": "none", "seed": 2, "before": [56000, 119341], "after": [56000, 119341]}
+{"version": "original", "task": "binary", "strategy": "class_weight", "seed": 2, "before": [56000, 119341], "after": [56000, 119341]}
+{"version": "original", "task": "binary", "strategy": "rus", "seed": 2, "before": [56000, 119341], "after": [56000, 56000]}
+{"version": "original", "task": "binary", "strategy": "rus_partial", "seed": 2, "before": [56000, 119341], "after": [56000, 87670]}
+{"version": "original", "task": "binary", "strategy": "smotenc", "seed": 2, "before": [56000, 119341], "after": [119341, 119341]}
+{"version": "original", "task": "multiclass", "strategy": "none", "seed": 0, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "class_weight", "seed": 0, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "rus", "seed": 0, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [130, 130, 130, 130, 130, 130, 130, 130, 130, 130]}
+{"version": "original", "task": "multiclass", "strategy": "rus_partial", "seed": 0, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 11377, 11377, 11377, 11377, 11377, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "smotenc", "seed": 0, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000]}
+{"version": "original", "task": "multiclass", "strategy": "none", "seed": 1, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "class_weight", "seed": 1, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "rus", "seed": 1, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [130, 130, 130, 130, 130, 130, 130, 130, 130, 130]}
+{"version": "original", "task": "multiclass", "strategy": "rus_partial", "seed": 1, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 11377, 11377, 11377, 11377, 11377, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "smotenc", "seed": 1, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000]}
+{"version": "original", "task": "multiclass", "strategy": "none", "seed": 2, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "class_weight", "seed": 2, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "rus", "seed": 2, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [130, 130, 130, 130, 130, 130, 130, 130, 130, 130]}
+{"version": "original", "task": "multiclass", "strategy": "rus_partial", "seed": 2, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [2000, 1746, 11377, 11377, 11377, 11377, 11377, 10491, 1133, 130]}
+{"version": "original", "task": "multiclass", "strategy": "smotenc", "seed": 2, "before": [2000, 1746, 12264, 33393, 18184, 40000, 56000, 10491, 1133, 130], "after": [56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000, 56000]}
+{"version": "dedup", "task": "binary", "strategy": "none", "seed": 0, "before": [51890, 55850], "after": [51890, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "class_weight", "seed": 0, "before": [51890, 55850], "after": [51890, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "rus", "seed": 0, "before": [51890, 55850], "after": [51890, 51890]}
+{"version": "dedup", "task": "binary", "strategy": "rus_partial", "seed": 0, "before": [51890, 55850], "after": [51890, 53870]}
+{"version": "dedup", "task": "binary", "strategy": "smotenc", "seed": 0, "before": [51890, 55850], "after": [55850, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "none", "seed": 1, "before": [51890, 55850], "after": [51890, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "class_weight", "seed": 1, "before": [51890, 55850], "after": [51890, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "rus", "seed": 1, "before": [51890, 55850], "after": [51890, 51890]}
+{"version": "dedup", "task": "binary", "strategy": "rus_partial", "seed": 1, "before": [51890, 55850], "after": [51890, 53870]}
+{"version": "dedup", "task": "binary", "strategy": "smotenc", "seed": 1, "before": [51890, 55850], "after": [55850, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "none", "seed": 2, "before": [51890, 55850], "after": [51890, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "class_weight", "seed": 2, "before": [51890, 55850], "after": [51890, 55850]}
+{"version": "dedup", "task": "binary", "strategy": "rus", "seed": 2, "before": [51890, 55850], "after": [51890, 51890]}
+{"version": "dedup", "task": "binary", "strategy": "rus_partial", "seed": 2, "before": [51890, 55850], "after": [51890, 53870]}
+{"version": "dedup", "task": "binary", "strategy": "smotenc", "seed": 2, "before": [51890, 55850], "after": [55850, 55850]}
+{"version": "dedup", "task": "multiclass", "strategy": "none", "seed": 0, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "class_weight", "seed": 0, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "rus", "seed": 0, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [127, 127, 127, 127, 127, 127, 127, 127, 127, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "rus_partial", "seed": 0, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 3993, 3993, 3993, 3993, 3993, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "smotenc", "seed": 0, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890]}
+{"version": "dedup", "task": "multiclass", "strategy": "none", "seed": 1, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "class_weight", "seed": 1, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "rus", "seed": 1, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [127, 127, 127, 127, 127, 127, 127, 127, 127, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "rus_partial", "seed": 1, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 3993, 3993, 3993, 3993, 3993, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "smotenc", "seed": 1, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890]}
+{"version": "dedup", "task": "multiclass", "strategy": "none", "seed": 2, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "class_weight", "seed": 2, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "rus", "seed": 2, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [127, 127, 127, 127, 127, 127, 127, 127, 127, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "rus_partial", "seed": 2, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [1594, 1535, 3806, 3993, 3993, 3993, 3993, 3993, 1091, 127]}
+{"version": "dedup", "task": "multiclass", "strategy": "smotenc", "seed": 2, "before": [1594, 1535, 3806, 19844, 16150, 4181, 51890, 7522, 1091, 127], "after": [51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890, 51890]}

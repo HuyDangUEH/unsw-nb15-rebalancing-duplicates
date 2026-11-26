@@ -1,0 +1,3 @@
+Policy: a duplicate is a row whose features AND category label equal an earlier row; it is removed (first occurrence kept).
+Feature vectors that occur with different labels (label conflicts) are kept in every version, with all their labels,
+and reported in label_conflicts_train.csv. Test rows whose feature vector occurs in training are overlap, regardless of label.

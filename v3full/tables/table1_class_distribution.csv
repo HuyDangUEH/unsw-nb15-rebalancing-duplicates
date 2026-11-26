@@ -1,0 +1,11 @@
+attack_cat,train_original,train_dedup,test_full,test_clean,% train_original,IR (max/class)
+Normal,56000,51890,37000,33666,31.94,1.0
+Generic,40000,4181,18871,3393,22.81,1.4
+Exploits,33393,19844,11132,7391,19.04,1.7
+Fuzzers,18184,16150,6062,4625,10.37,3.1
+DoS,12264,3806,4089,1481,6.99,4.6
+Reconnaissance,10491,7522,3496,2277,5.98,5.3
+Analysis,2000,1594,677,328,1.14,28.0
+Backdoor,1746,1535,583,345,1.0,32.1
+Shellcode,1133,1091,378,365,0.65,49.4
+Worms,130,127,44,44,0.07,430.8
