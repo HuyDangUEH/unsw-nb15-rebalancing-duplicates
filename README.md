@@ -1,6 +1,6 @@
 # Does Rebalancing Still Help When Duplicates Are Removed? — code, plan and results
 
-Material for the paper *Does Rebalancing Still Help When Duplicates Are Removed? A Controlled Study of Class Imbalance on UNSW-NB15* (X. H. Dang, Q. H. Nguyen, University of Economics Ho Chi Minh City).
+Material for the paper *Does Rebalancing Still Help When Duplicates Are Removed? A Controlled Study of Class Imbalance on UNSW-NB15* (Q. H. Nguyen, X. H. Dang, University of Economics Ho Chi Minh City).
 
 ## Contents
 
